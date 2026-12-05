@@ -11,5 +11,5 @@ jobs:
         run: echo "Bye this is first workflow in github action"
 
       - name: fail job intentionally
-        run: exit 1
+        run: exit 0
 
